@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "meteordevelopment.meteorclient.zhcn.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ChatUtilsMixin",
+    "GuiRendererMixin",
+    "HudElementInfoMixin",
+    "MeteorClientMixin",
+    "ModuleMixin",
+    "SettingMixin",
+    "TabMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

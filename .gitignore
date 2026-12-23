@@ -1,0 +1,10 @@
+# 构建临时产物
+build/
+dist/
+*.class
+*.log
+.gradle/
+.DS_Store
+
+# 本地依赖与基线
+*.jar

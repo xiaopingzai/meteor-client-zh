@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="GPL-3.0"
+issueTrackerURL="https://github.com/xiaopingzai/meteor-client-zh/issues"
+
+[[mods]]
+modId="meteorclient"
+version="1.21.11-neoforge.2"
+displayName="Meteor Client 简体中文汉化版 (NeoForge 1.21.11)"
+authors="MineGame159, squidoodly, seasnail"
+description='''Meteor Client 简体中文汉化整合版（非官方 NeoForge 移植）。适配 Minecraft 1.21.11 / NeoForge 21.11.x，内置完整汉化，包含透明方块渲染修复与 HeypixelMod 兼容处理。'''
+logoFile="assets/meteor-client/icon.png"
+
+[[mixins]]
+config="meteor-client.mixins.json"
+
+[[mixins]]
+config="meteor-client-zhcn.mixins.json"
+
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"
+
+[[dependencies.meteorclient]]
+modId="neoforge"
+type="required"
+versionRange="[21.11.0,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.meteorclient]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.11]"
+ordering="NONE"
+side="CLIENT"
