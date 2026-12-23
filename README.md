@@ -4,7 +4,9 @@ Meteor Client 的中文版，界面、模块和设置项都已汉化，开箱即
 
 ## 下载
 
-| 游戏版本 | 加载器 | 下载 |
+**[前往 Meteor Client 下载站](https://xiaopingzai.github.io/MeteorClient/)**，可下载官方版本、汉化版和 Baritone。
+
+| 游戏版本 | 加载器 | 直接下载 |
 | --- | --- | --- |
 | Minecraft 26.4 / 26.4.1+ | Fabric | [下载汉化版](https://github.com/xiaopingzai/meteor-client-zh/releases/download/v26.4-fabric-zhcn.2/meteor-client-26.4-fabric-zh_cn.jar) |
 | Minecraft 1.21.11 | NeoForge | [下载汉化版](https://github.com/xiaopingzai/meteor-client-zh/releases/download/v1.21.11-neoforge.2/meteor-client-1.21.11-neoforge.jar) |

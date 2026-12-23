@@ -4,7 +4,9 @@ Chinese version of Meteor Client with a fully translated interface, modules, and
 
 ## Download
 
-| Minecraft | Loader | Download |
+**[Open the Meteor Client download site](https://xiaopingzai.github.io/MeteorClient/)** for official builds, the Chinese edition, and Baritone.
+
+| Minecraft | Loader | Direct download |
 | --- | --- | --- |
 | 26.4 / 26.4.1+ | Fabric | [Download](https://github.com/xiaopingzai/meteor-client-zh/releases/download/v26.4-fabric-zhcn.2/meteor-client-26.4-fabric-zh_cn.jar) |
 | 1.21.11 | NeoForge | [Download](https://github.com/xiaopingzai/meteor-client-zh/releases/download/v1.21.11-neoforge.2/meteor-client-1.21.11-neoforge.jar) |
